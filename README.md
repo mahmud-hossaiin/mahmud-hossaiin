@@ -6,7 +6,7 @@ Data Scientist and prospective PhD researcher in **agentic and trustworthy AI**.
 
 **Research Interests:** Agentic & Multi-agent AI Systems · Security of Computer-use and Web Agents (Prompt Injection) · Large Language Models & RAG · Trustworthy and Explainable AI (Faithful Explanations, Evidence-grounded Outputs) · AI for Healthcare · Deep Learning for Medical Imaging
 
-🔭 Currently working on **[Lost in Script](https://github.com/mahmud-hossaiin/lost-in-script)**, a benchmark and defense for **multilingual visual prompt injection** in **computer-use and web agents** ([interactive demo](https://mahmud-hossaiin.github.io/lost-in-script/demo/))
+🔭 Currently working on **[Lost in Script](https://github.com/mahmud-hossaiin/lost-in-script)**, a benchmark and defense evaluation for **multilingual visual prompt injection** in **computer-use and web agents**, comparing attacks shown on the screen with the same attacks in the page text ([interactive demo](https://mahmud-hossaiin.github.io/lost-in-script/demo/))
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://mahmud-hossaiin.github.io)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmudhossain1745@gmail.com)
